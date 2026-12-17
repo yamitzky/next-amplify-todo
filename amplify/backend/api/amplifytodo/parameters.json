@@ -1,0 +1,10 @@
+{
+    "AppSyncApiName": "amplifytodo",
+    "DynamoDBBillingMode": "PAY_PER_REQUEST",
+    "AuthCognitoUserPoolId": {
+        "Fn::GetAtt": [
+            "authamplifytodob0b00e64",
+            "Outputs.UserPoolId"
+        ]
+    }
+}

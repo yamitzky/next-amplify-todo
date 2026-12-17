@@ -14,7 +14,7 @@ type WrapperProps = {
 
 type Props = Omit<ButtonHTMLAttributes<HTMLButtonElement>, 'type'> & OwnProps
 
-const StyledButton = styled('button')<WrapperProps>`
+const StyledButton = styled('button') <WrapperProps>`
   appearance: none;
   border: 1px solid #89d2dd;
   background: #f4fbfc;
